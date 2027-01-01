@@ -1,0 +1,349 @@
+
+
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- GOOGLE VERIFIKACIJA -->
+  <meta name="google-site-verification" content="3R2UK1LwiQxR17u7lKwIbFqpAjKJM_DKOicCZwJbS3I">
+
+  <meta name="description" content="GV PORTAL - igrice, tutorijali, programiranje, novosti i preporuke.">
+  <title>GV PORTAL</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #071426;
+      color: #fff;
+    }
+
+    header {
+      background: #0b1d35;
+      padding: 22px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 18px;
+      border-bottom: 1px solid #19395d;
+    }
+
+    .logo {
+      font-size: 27px;
+      font-weight: bold;
+      color: #55b8ff;
+      letter-spacing: 1px;
+    }
+
+    nav {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #dcecff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #55b8ff;
+    }
+
+    .hero {
+      min-height: 390px;
+      padding: 90px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #102e52, #071426);
+    }
+
+    .hero h1 {
+      font-size: clamp(36px, 6vw, 58px);
+      margin-bottom: 18px;
+    }
+
+    .hero p {
+      color: #b9cce2;
+      font-size: 18px;
+      margin-bottom: 28px;
+    }
+
+    .search {
+      width: min(500px, 90%);
+      padding: 15px;
+      border: 1px solid #37648e;
+      border-radius: 10px;
+      background: #10233b;
+      color: white;
+      font-size: 16px;
+    }
+
+    main {
+      width: 86%;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    section {
+      padding: 65px 0;
+    }
+
+    section h2 {
+      font-size: 30px;
+      margin-bottom: 25px;
+      border-left: 5px solid #39aaff;
+      padding-left: 14px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #10233b;
+      border: 1px solid #1d4167;
+      border-radius: 14px;
+      padding: 25px;
+      transition: 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: #39aaff;
+    }
+
+    .card h3 {
+      color: #65bdff;
+      margin-bottom: 12px;
+      font-size: 21px;
+    }
+
+    .card p {
+      color: #b9cce2;
+      line-height: 1.6;
+    }
+
+    .categories {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 22px;
+    }
+
+    .categories button {
+      background: #102d4c;
+      color: white;
+      border: 1px solid #37648e;
+      padding: 10px 16px;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+
+    .categories button.active,
+    .categories button:hover {
+      background: #1688d4;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    footer {
+      text-align: center;
+      padding: 28px;
+      background: #0b1d35;
+      color: #9db5ce;
+      border-top: 1px solid #19395d;
+    }
+
+    @media (max-width: 650px) {
+      header {
+        justify-content: center;
+      }
+
+      nav {
+        justify-content: center;
+        gap: 14px;
+      }
+
+      main {
+        width: 90%;
+      }
+
+      .hero {
+        padding: 70px 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">GV PORTAL</div>
+
+    <nav>
+      <a href="#pocetna">Početna</a>
+      <a href="#tutorijali">Tutorijali</a>
+      <a href="#igrice">Igrice</a>
+      <a href="#programiranje">Programiranje</a>
+      <a href="#ostalo">Ostalo</a>
+    </nav>
+  </header>
+
+  <div class="hero" id="pocetna">
+    <h1>Dobrodošli na GV PORTAL</h1>
+    <p>Otkrijte tutorijale, igrice, programiranje i još mnogo toga.</p>
+    <input
+      class="search"
+      id="search"
+      type="search"
+      placeholder="Pretraži GV PORTAL..."
+    >
+  </div>
+
+  <main>
+
+    <section id="tutorijali">
+      <h2>Tutorijali</h2>
+      <div class="cards">
+        <article class="card searchable">
+          <h3>Računari</h3>
+          <p>Korisni saveti i objašnjenja o računarima.</p>
+        </article>
+
+        <article class="card searchable">
+          <h3>Snimanje</h3>
+          <p>Saveti za snimanje i uređivanje video-sadržaja.</p>
+        </article>
+
+        <article class="card searchable">
+          <h3>Internet</h3>
+          <p>Upoznajte internet i njegove mogućnosti.</p>
+        </article>
+
+        <article class="card searchable">
+          <h3>Podešavanja</h3>
+          <p>Praktična podešavanja i korisni trikovi.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="igrice">
+      <h2>Igrice</h2>
+
+      <div class="categories">
+        <button class="active" data-filter="sve">Sve igrice</button>
+        <button data-filter="nove">Nove igrice</button>
+        <button data-filter="popularne">Popularne igrice</button>
+        <button data-filter="priprema">U pripremi</button>
+      </div>
+
+      <div class="cards" id="gameCards">
+        <article class="card searchable" data-category="nove">
+          <h3>Nove igrice</h3>
+          <p>Ovde će biti predstavljene nove igrice.</p>
+        </article>
+
+        <article class="card searchable" data-category="popularne">
+          <h3>Popularne igrice</h3>
+          <p>Ovde će biti predstavljene popularne igrice.</p>
+        </article>
+
+        <article class="card searchable" data-category="priprema">
+          <h3>Igrice u pripremi</h3>
+          <p>Ovde će biti predstavljene igrice koje su u pripremi.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="programiranje">
+      <h2>Programiranje</h2>
+      <div class="cards">
+        <article class="card searchable">
+          <h3>HTML</h3>
+          <p>Naučite osnove izrade internet stranica.</p>
+        </article>
+
+        <article class="card searchable">
+          <h3>CSS</h3>
+          <p>Uredite izgled i dizajn svojih stranica.</p>
+        </article>
+
+        <article class="card searchable">
+          <h3>JavaScript</h3>
+          <p>Dodajte funkcije i interaktivnost svojim projektima.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="ostalo">
+      <h2>Ostalo</h2>
+      <div class="cards">
+        <article class="card searchable">
+          <h3>Novosti</h3>
+          <p>Najnovije informacije i objave.</p>
+        </article>
+
+        <article class="card searchable">
+          <h3>Preporuke</h3>
+          <p>Zanimljive preporuke i korisni predlozi.</p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    © 2027 GV PORTAL. Sva prava zadržana.
+  </footer>
+
+  <script>
+    const search = document.getElementById("search");
+    const cards = document.querySelectorAll(".searchable");
+
+    search.addEventListener("input", function () {
+      const value = this.value.toLowerCase();
+
+      cards.forEach(card => {
+        card.classList.toggle(
+          "hidden",
+          !card.textContent.toLowerCase().includes(value)
+        );
+      });
+    });
+
+    const buttons = document.querySelectorAll(".categories button");
+    const games = document.querySelectorAll("#gameCards .card");
+
+    buttons.forEach(button => {
+      button.addEventListener("click", () => {
+        buttons.forEach(item => item.classList.remove("active"));
+        button.classList.add("active");
+
+        const filter = button.dataset.filter;
+
+        games.forEach(card => {
+          card.classList.toggle(
+            "hidden",
+            filter !== "sve" && card.dataset.category !== filter
+          );
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
